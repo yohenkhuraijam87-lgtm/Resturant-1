@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-gold-50: #fefcf6;
+  --color-gold-150: #faeed3;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+  --color-gold-600: #d97706;
+  --color-gold-700: #b45309;
+  --color-champagne: #f3ebd5;
+  --color-veloura-dark: #050505;
+  --color-veloura-card: #0c0c0f;
+}
+
+/* Base style settings and luxury custom tweaks */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-veloura-dark);
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    color: #f3f4f6;
+    overflow-x: hidden;
+  }
+
+  /* Custom high-end scrollbar for luxury feel */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0d0d0f;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a30;
+    border-radius: 4px;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #d4af37;
+  }
+}
+
+/* Custom interactive glassy / glow effects */
+.glass-panel {
+  background: rgba(18, 18, 21, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-panel-gold {
+  background: rgba(20, 17, 13, 0.45);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(214, 180, 110, 0.15);
+}
+
+.gold-glow {
+  box-shadow: 0 0 40px -10px rgba(212, 175, 55, 0.25);
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 0 50px -5px rgba(212, 175, 55, 0.4);
+}
+
+.amber-glow {
+  box-shadow: 0 0 40px -10px rgba(245, 158, 11, 0.2);
+}
+
+/* Animated luxury background grid pattern */
+.bg-grid-glow {
+  background-image: 
+    radial-gradient(ellipse at 50% -20%, rgba(212, 175, 55, 0.15), transparent 70%),
+    radial-gradient(ellipse at 0% 100%, rgba(245, 158, 11, 0.1), transparent 60%),
+    radial-gradient(ellipse at 100% 50%, rgba(180, 83, 9, 0.08), transparent 50%);
+}
+
+/* Marquee Animations for visual addictive element */
+@keyframes marquee-left {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0%); }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 35s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 35s linear infinite;
+}
+
+/* Cinematic Slow Zoom */
+@keyframes slow-pan-zoom {
+  0% {
+    transform: scale(1) translate(0px, 0px);
+  }
+  50% {
+    transform: scale(1.08) translate(-10px, 5px);
+  }
+  100% {
+    transform: scale(1) translate(0px, 0px);
+  }
+}
+
+.animate-slow-pan {
+  animation: slow-pan-zoom 26s infinite ease-in-out;
+}
+
+/* Gold Text Shimmer Effect */
+@keyframes text-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text-shimmer-gold {
+  background: linear-gradient(
+    to right,
+    #ffffff 20%,
+    #ffe9a6 40%,
+    #d4af37 60%,
+    #ffe9a6 80%,
+    #ffffff 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: text-shimmer 8s linear infinite;
+}

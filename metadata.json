@@ -1,0 +1,6 @@
+{
+  "name": "Veloura Social",
+  "description": "Premium, cinematic, and visually addictive landing page for Veloura Social, showcasing affordable luxury dining, accessories, and instagrammable spots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
